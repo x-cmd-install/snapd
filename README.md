@@ -14,12 +14,12 @@ x install snapd
 
 ## Code insight
 
-Total: **967,624** lines of code across **4831** files in the top 5 languages.
+Total: **968,149** lines of code across **4831** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 803,867 | 151,917 | 140,813 | 2796 |
-| Yaml | 79,592 | 10,729 | 16,100 | 1778 |
+| Go | 804,349 | 151,938 | 140,891 | 2796 |
+| Yaml | 79,621 | 10,732 | 16,101 | 1778 |
 | C | 16,282 | 4,588 | 2,735 | 126 |
 | Python | 16,131 | 768 | 2,864 | 129 |
 | RPMSpecfile | 14,355 | 279 | 443 | 2 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.78` (2026-10-07)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-05
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 2,064 · **Forks**: 720 · **Open issues**: 0 · **Contributors**: 316
+- **Stars**: 2,065 · **Forks**: 718 · **Open issues**: 0 · **Contributors**: 316
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 15257 · **Open PRs**: 316 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 63915
+- **Releases**: 183 · **Merged PRs**: 15271 · **Open PRs**: 310 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 63927
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for snapd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:05:10Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:42:06Z._
