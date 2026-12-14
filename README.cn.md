@@ -14,12 +14,12 @@ x install snapd
 
 ## 代码洞察
 
-合计: **969,754** 行代码（覆盖前 5 种语言、共 **4836** 个文件）。
+合计: **969,746** 行代码（覆盖前 5 种语言、共 **4836** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Go | 805,727 | 152,292 | 141,066 | 2800 |
-| Yaml | 79,812 | 10,766 | 16,115 | 1779 |
+| Yaml | 79,815 | 10,766 | 16,115 | 1779 |
 | C | 16,291 | 4,586 | 2,735 | 126 |
 | Python | 16,131 | 768 | 2,864 | 129 |
 | RPMSpecfile | 14,355 | 279 | 443 | 2 |
@@ -42,27 +42,27 @@ x install snapd
 ## 发布
 
 - **最新版本**: `2.78` (2026-10-07)
-- **最近提交**: 2026-12-11
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 2,065 · **Fork**: 720 · **开放 issue**: 0 · **贡献者**: 316
+- **Star**: 2,065 · **Fork**: 721 · **开放 issue**: 0 · **贡献者**: 316
 
 ## 累计统计
 
-- **发布数**: 183 · **已合并 PR**: 15303 · **开放 PR**: 312 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 63959
+- **发布数**: 183 · **已合并 PR**: 15304 · **开放 PR**: 316 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 63960
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -71,6 +71,20 @@ x install snapd
 | [snapd_2.78.no-vendor.tar.xz](https://github.com/snapcore/snapd/releases/download/2.78/snapd_2.78.no-vendor.tar.xz) | 8.0 MiB | `other` |
 | [snapd_2.78.only-vendor.tar.xz](https://github.com/snapcore/snapd/releases/download/2.78/snapd_2.78.only-vendor.tar.xz) | 2.1 MiB | `other` |
 | [snapd_2.78.vendor.tar.xz](https://github.com/snapcore/snapd/releases/download/2.78/snapd_2.78.vendor.tar.xz) | 10.1 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/snapd) 上共有 **80** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**51** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.77.1` | ⚠️ outdated |
+| Debian 14 | `2.77.1` | ⚠️ outdated |
+| Debian 13 | `2.68.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.78` | ✅ latest |
+| Ubuntu 24.04 LTS | `2.78` | ✅ latest |
+| Homebrew | `2.78` | ✅ latest |
+| Fedora rawhide | `2.77.1` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -81,4 +95,4 @@ snapd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T13:28:49Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:35:53Z._
