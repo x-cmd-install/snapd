@@ -1,25 +1,5 @@
-- repo: wikidata
-  srcname: Q105423811
-  visiblename: snapd
-  version: "2.78"
-  origversion: null
-  status: newest
-  summary: daemon and tools for management of snap packages
-  licenses:
-    - GNU General Public License, version 3.0
-- repo: aosc
-  srcname: app-admin/snapd
-  binname: snapd
-  visiblename: snapd
-  version: 2.74.1
-  origversion: 2.74.1-6
-  status: outdated
-  summary: Utilities to manage snap packages
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - admin
-- repo: aur
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: snapd
   binname: snapd
   visiblename: snapd
@@ -27,11 +7,8 @@
   origversion: 2.78-1
   status: newest
   summary: Service and tools for management of snap packages.
-  maintainers:
-    - bboozzoo@aur
-    - zyga@aur
   licenses:
-    - GPL3
+    - GPL-3.0-or-later
 - repo: alt_p11
   srcname: snapd
   binnames:
@@ -68,6 +45,31 @@
     - GPLv3
   categories:
     - System/Configuration/Other
+- repo: aosc
+  srcname: app-admin/snapd
+  binname: snapd
+  visiblename: snapd
+  version: 2.74.1
+  origversion: 2.74.1-6
+  status: outdated
+  summary: Utilities to manage snap packages
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - admin
+- repo: aur
+  srcname: snapd
+  binname: snapd
+  visiblename: snapd
+  version: "2.78"
+  origversion: 2.78-1
+  status: newest
+  summary: Service and tools for management of snap packages.
+  maintainers:
+    - bboozzoo@aur
+    - zyga@aur
+  licenses:
+    - GPL3
 - repo: aur
   srcname: snapd-git
   binname: snapd-git
@@ -80,24 +82,17 @@
     - lauradestrigter@aur
   licenses:
     - GPL3
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: epel_8
   srcname: snapd
-  binnames:
-    - golang-github-snapcore-snapd-dev
-    - snapd
-    - snap-confine
-    - ubuntu-core-launcher
   visiblename: snapd
-  version: 2.68.3
-  origversion: 2.68.3-3+deb13u1
+  version: 2.77.1
+  origversion: 2.77.1-0.el8
   status: outdated
-  maintainers:
-    - mwhudson@debian.org
-    - me@zygoon.pl
-    - mvo@debian.org
+  summary: A transactional software package manager
+  licenses:
+    - GPL-3.0-only
   categories:
-    - misc
+    - Unspecified
 - repo: debian_13
   subrepo: trixie/main
   srcname: snapd
@@ -220,17 +215,6 @@
     - mwhudson@debian.org
   categories:
     - misc
-- repo: epel_8
-  srcname: snapd
-  visiblename: snapd
-  version: 2.77.1
-  origversion: 2.77.1-0.el8
-  status: outdated
-  summary: A transactional software package manager
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Unspecified
 - repo: epel_9
   srcname: snapd
   binnames:
@@ -267,24 +251,6 @@
     - GPL-3.0-only
   categories:
     - Unspecified
-- repo: parrot
-  subrepo: parrot/main
-  srcname: snapd
-  binnames:
-    - golang-github-snapcore-snapd-dev
-    - snapd
-    - snap-confine
-    - ubuntu-core-launcher
-  visiblename: snapd
-  version: 2.68.3
-  origversion: 2.68.3-3+deb13u1
-  status: outdated
-  maintainers:
-    - mwhudson@debian.org
-    - me@zygoon.pl
-    - mvo@debian.org
-  categories:
-    - misc
 - repo: fedora_40
   subrepo: updates
   srcname: snapd
@@ -519,17 +485,6 @@
   summary: Service and tools for management of snap packages.
   licenses:
     - GPL-3.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: snapd
-  binname: snapd
-  visiblename: snapd
-  version: "2.78"
-  origversion: 2.78-1
-  status: newest
-  summary: Service and tools for management of snap packages.
-  licenses:
-    - GPL-3.0-or-later
 - repo: openmamba
   subrepo: base
   srcname: snapd
@@ -580,6 +535,42 @@
     - GPL-3.0-only
   categories:
     - System/Packaging
+- repo: parrot
+  subrepo: parrot/main
+  srcname: snapd
+  binnames:
+    - golang-github-snapcore-snapd-dev
+    - snapd
+    - snap-confine
+    - ubuntu-core-launcher
+  visiblename: snapd
+  version: 2.68.3
+  origversion: 2.68.3-3+deb13u1
+  status: outdated
+  maintainers:
+    - mwhudson@debian.org
+    - me@zygoon.pl
+    - mvo@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: snapd
+  binnames:
+    - golang-github-snapcore-snapd-dev
+    - snapd
+    - snap-confine
+    - ubuntu-core-launcher
+  visiblename: snapd
+  version: 2.68.3
+  origversion: 2.68.3-3+deb13u1
+  status: outdated
+  maintainers:
+    - mwhudson@debian.org
+    - me@zygoon.pl
+    - mvo@debian.org
+  categories:
+    - misc
 - repo: pureos_landing
   subrepo: landing/main
   srcname: snapd
@@ -764,27 +755,6 @@
   categories:
     - devel
 - repo: ubuntu_25_04
-  subrepo: plucky-updates/main
-  srcname: snapd
-  binnames:
-    - golang-github-ubuntu-core-snappy-dev
-    - golang-github-snapcore-snapd-dev
-    - snapd
-    - ubuntu-snappy
-    - ubuntu-snappy-cli
-    - ubuntu-core-snapd-units
-    - snap-confine
-    - ubuntu-core-launcher
-    - snapd-xdg-open
-  visiblename: snapd
-  version: "2.73"
-  origversion: 2.73+ubuntu25.04
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - devel
-- repo: ubuntu_25_04
   subrepo: plucky/main
   srcname: snapd
   binnames:
@@ -801,6 +771,27 @@
   version: 2.67.1+25.04
   origversion: null
   status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - devel
+- repo: ubuntu_25_04
+  subrepo: plucky-updates/main
+  srcname: snapd
+  binnames:
+    - golang-github-ubuntu-core-snappy-dev
+    - golang-github-snapcore-snapd-dev
+    - snapd
+    - ubuntu-snappy
+    - ubuntu-snappy-cli
+    - ubuntu-core-snapd-units
+    - snap-confine
+    - ubuntu-core-launcher
+    - snapd-xdg-open
+  visiblename: snapd
+  version: "2.73"
+  origversion: 2.73+ubuntu25.04
+  status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
@@ -848,20 +839,6 @@
   categories:
     - devel
 - repo: ubuntu_26_04
-  subrepo: resolute/main
-  srcname: snapd
-  binnames:
-    - golang-github-snapcore-snapd-dev
-    - snapd
-  visiblename: snapd
-  version: 2.74.1
-  origversion: 2.74.1+ubuntu26.04.4
-  status: legacy
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - devel
-- repo: ubuntu_26_04
   subrepo: resolute-updates/main
   srcname: snapd
   binnames:
@@ -871,6 +848,20 @@
   version: "2.78"
   origversion: 2.78+ubuntu26.04
   status: newest
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - devel
+- repo: ubuntu_26_04
+  subrepo: resolute/main
+  srcname: snapd
+  binnames:
+    - golang-github-snapcore-snapd-dev
+    - snapd
+  visiblename: snapd
+  version: 2.74.1
+  origversion: 2.74.1+ubuntu26.04.4
+  status: legacy
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
@@ -917,6 +908,15 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - devel
+- repo: wikidata
+  srcname: Q105423811
+  visiblename: snapd
+  version: "2.78"
+  origversion: null
+  status: newest
+  summary: daemon and tools for management of snap packages
+  licenses:
+    - GNU General Public License, version 3.0
 - repo: debian_11
   subrepo: bullseye-security/main
   srcname: snapd
@@ -1054,13 +1054,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: pld
-  srcname: snapd
-  visiblename: snapd
-  version: 2.56.2
-  origversion: 2.56.2-1
-  status: outdated
-  vulnerable: true
 - repo: gentoo
   srcname: app-containers/snapd
   visiblename: app-containers/snapd
@@ -1170,6 +1163,13 @@
   categories:
     - misc
   vulnerable: true
+- repo: pld
+  srcname: snapd
+  visiblename: snapd
+  version: 2.56.2
+  origversion: 2.56.2-1
+  status: outdated
+  vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: snapd
@@ -1275,28 +1275,6 @@
     - devel
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic-updates/main
-  srcname: snapd
-  binnames:
-    - golang-github-ubuntu-core-snappy-dev
-    - golang-github-snapcore-snapd-dev
-    - snapd
-    - ubuntu-snappy
-    - ubuntu-snappy-cli
-    - ubuntu-core-snapd-units
-    - snap-confine
-    - ubuntu-core-launcher
-    - snapd-xdg-open
-  visiblename: snapd
-  version: 2.58+18.04.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - devel
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic/main
   srcname: snapd
   binnames:
@@ -1313,6 +1291,28 @@
   version: 2.32.5+18.04
   origversion: null
   status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - devel
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/main
+  srcname: snapd
+  binnames:
+    - golang-github-ubuntu-core-snappy-dev
+    - golang-github-snapcore-snapd-dev
+    - snapd
+    - ubuntu-snappy
+    - ubuntu-snappy-cli
+    - ubuntu-core-snapd-units
+    - snap-confine
+    - ubuntu-core-launcher
+    - snapd-xdg-open
+  visiblename: snapd
+  version: 2.58+18.04.1
+  origversion: null
+  status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
