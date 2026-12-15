@@ -14,12 +14,12 @@ x install snapd
 
 ## Code insight
 
-Total: **969,746** lines of code across **4836** files in the top 5 languages.
+Total: **970,117** lines of code across **4837** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 805,727 | 152,292 | 141,066 | 2800 |
-| Yaml | 79,815 | 10,766 | 16,115 | 1779 |
+| Go | 806,035 | 152,298 | 141,112 | 2800 |
+| Yaml | 79,871 | 10,782 | 16,122 | 1780 |
 | C | 16,291 | 4,586 | 2,735 | 126 |
 | Python | 16,131 | 768 | 2,864 | 129 |
 | RPMSpecfile | 14,355 | 279 | 443 | 2 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.78` (2026-10-07)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 2,065 · **Forks**: 721 · **Open issues**: 0 · **Contributors**: 316
+- **Stars**: 2,065 · **Forks**: 722 · **Open issues**: 0 · **Contributors**: 316
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 15304 · **Open PRs**: 316 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 63960
+- **Releases**: 183 · **Merged PRs**: 15315 · **Open PRs**: 309 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 63971
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -71,20 +71,6 @@ Lowest-scoring checks:
 | [snapd_2.78.no-vendor.tar.xz](https://github.com/snapcore/snapd/releases/download/2.78/snapd_2.78.no-vendor.tar.xz) | 8.0 MiB | `other` |
 | [snapd_2.78.only-vendor.tar.xz](https://github.com/snapcore/snapd/releases/download/2.78/snapd_2.78.only-vendor.tar.xz) | 2.1 MiB | `other` |
 | [snapd_2.78.vendor.tar.xz](https://github.com/snapcore/snapd/releases/download/2.78/snapd_2.78.vendor.tar.xz) | 10.1 MiB | `other` |
-
-## Distribution status
-
-Reported by **80** distros on [repology.org](https://repology.org/project/snapd). **14** are ✅ on the latest upstream release, **51** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.77.1` | ⚠️ outdated |
-| Debian 14 | `2.77.1` | ⚠️ outdated |
-| Debian 13 | `2.68.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.78` | ✅ latest |
-| Ubuntu 24.04 LTS | `2.78` | ✅ latest |
-| Homebrew | `2.78` | ✅ latest |
-| Fedora rawhide | `2.77.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -95,4 +81,4 @@ Install metadata for snapd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:35:51Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:09:29Z._
