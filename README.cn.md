@@ -19,7 +19,7 @@ x install snapd
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Go | 806,789 | 152,454 | 141,268 | 2802 |
-| Yaml | 80,082 | 10,846 | 16,103 | 1780 |
+| Yaml | 80,082 | 10,848 | 16,103 | 1780 |
 | C | 16,291 | 4,586 | 2,735 | 126 |
 | Python | 16,122 | 769 | 2,862 | 129 |
 | RPMSpecfile | 14,355 | 279 | 443 | 2 |
@@ -47,22 +47,22 @@ x install snapd
 
 ## 流行度
 
-- **Star**: 2,066 · **Fork**: 724 · **开放 issue**: 0 · **贡献者**: 317
+- **Star**: 2,066 · **Fork**: 725 · **开放 issue**: 0 · **贡献者**: 317
 
 ## 累计统计
 
-- **发布数**: 183 · **已合并 PR**: 15338 · **开放 PR**: 299 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 63999
+- **发布数**: 183 · **已合并 PR**: 15340 · **开放 PR**: 307 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 64001
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-18 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-20 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-22 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-27 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -71,6 +71,20 @@ x install snapd
 | [snapd_2.78.no-vendor.tar.xz](https://github.com/snapcore/snapd/releases/download/2.78/snapd_2.78.no-vendor.tar.xz) | 8.0 MiB | `other` |
 | [snapd_2.78.only-vendor.tar.xz](https://github.com/snapcore/snapd/releases/download/2.78/snapd_2.78.only-vendor.tar.xz) | 2.1 MiB | `other` |
 | [snapd_2.78.vendor.tar.xz](https://github.com/snapcore/snapd/releases/download/2.78/snapd_2.78.vendor.tar.xz) | 10.1 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/snapd) 上共有 **80** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**51** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.77.1` | ⚠️ outdated |
+| Debian 14 | `2.77.1` | ⚠️ outdated |
+| Debian 13 | `2.68.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.78` | ✅ latest |
+| Ubuntu 24.04 LTS | `2.78` | ✅ latest |
+| Homebrew | `2.78` | ✅ latest |
+| Fedora rawhide | `2.77.1` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -81,4 +95,4 @@ snapd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T07:59:43Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:15:37Z._
