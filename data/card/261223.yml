@@ -1,0 +1,236 @@
+about:
+  description: "The snapd and snap tools enable systems to work with .snap files."
+  license: GPL-3.0
+  homepage: 
+  head: d0b0555
+  archived: false
+  latestVersion: "2.78"
+  latestRelease: "2.78"
+  latestPrerelease: ""
+  collectedAt: 2026-12-23T06:00:52Z
+timeline:
+  created: 2015-10-21
+  lastCommit: 2026-12-18
+  lastVersion: 2026-10-07
+  lastRelease: 2026-10-07
+  lastPrerelease: 
+popularity:
+  star: 2066
+  watcher: 78
+  fork: 727
+  release: 183
+  contributor: 315
+  pullRequest: 18133
+  issue: 0
+language:
+  Go: 34944337
+  C: 1018653
+  Shell: 826839
+  Python: 745845
+  Makefile: 141358
+  M4: 15936
+  Awk: 4127
+  Dockerfile: 2096
+  Tcl: 1269
+  HTML: 980
+  NSIS: 333
+  Meson: 295
+totalBytes: 37702068
+recent:
+  last30d:
+    since: 2026-11-23
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-24
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-24
+    release: 1
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-26
+    release: 5
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2025-12-28
+    release: 11
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-02
+    release: 23
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 183
+  mergedPR: 15346
+  openPR: 304
+  closedIssue: 0
+  openIssue: 0
+  commit: 64009
+---
+path: /home/runner/.x-repo/github.com/snapcore/snapd
+collectedAt: 2026-12-23T06:01:29Z
+loc:
+  Go:
+    code: 808579
+    comments: 152746
+    blanks: 141557
+    files: 2801
+  Yaml:
+    code: 80071
+    comments: 10840
+    blanks: 16109
+    files: 1781
+  C:
+    code: 16291
+    comments: 4586
+    blanks: 2735
+    files: 126
+  Python:
+    code: 16122
+    comments: 769
+    blanks: 2862
+    files: 129
+  RPMSpecfile:
+    code: 14355
+    comments: 279
+    blanks: 443
+    files: 2
+  Json:
+    code: 13430
+    comments: 0
+    blanks: 1
+    files: 225
+  Sh:
+    code: 11703
+    comments: 3078
+    blanks: 2393
+    files: 693
+  Bash:
+    code: 5138
+    comments: 502
+    blanks: 896
+    files: 94
+  CHeader:
+    code: 2469
+    comments: 7172
+    blanks: 679
+    files: 49
+  Autoconf:
+    code: 1534
+    comments: 406
+    blanks: 263
+    files: 45
+  Makefile:
+    code: 1289
+    comments: 320
+    blanks: 274
+    files: 31
+  Automake:
+    code: 474
+    comments: 86
+    blanks: 108
+    files: 1
+  Svg:
+    code: 397
+    comments: 1
+    blanks: 0
+    files: 15
+  Bitbake:
+    code: 345
+    comments: 72
+    blanks: 23
+    files: 43
+  ForgeConfig:
+    code: 248
+    comments: 46
+    blanks: 41
+    files: 10
+  ReStructuredText:
+    code: 195
+    comments: 0
+    blanks: 84
+    files: 3
+  AWK:
+    code: 58
+    comments: 50
+    blanks: 16
+    files: 3
+  Css:
+    code: 55
+    comments: 5
+    blanks: 4
+    files: 1
+  Dockerfile:
+    code: 55
+    comments: 5
+    blanks: 20
+    files: 5
+  Xml:
+    code: 21
+    comments: 0
+    blanks: 0
+    files: 1
+  Html:
+    code: 14
+    comments: 0
+    blanks: 4
+    files: 1
+  Meson:
+    code: 11
+    comments: 0
+    blanks: 3
+    files: 1
+  Toml:
+    code: 10
+    comments: 4
+    blanks: 2
+    files: 1
+  Ini:
+    code: 8
+    comments: 0
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 6267
+    blanks: 1632
+    files: 55
+  Text:
+    code: 0
+    comments: 758
+    blanks: 106
+    files: 40
+total:
+  code: 972965
+  comments: 187994
+  blanks: 170258
+  files: 6158
+---
+
+---
