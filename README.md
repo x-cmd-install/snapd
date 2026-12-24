@@ -24,6 +24,16 @@ Total: **972,872** lines of code across **4839** files in the top 5 languages.
 | Python | 16,122 | 769 | 2,862 | 129 |
 | RPMSpecfile | 14,355 | 279 | 443 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.8 / 10**
+
+Lowest-scoring checks:
+
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Binary-Artifacts** (0/10) — binaries present in source code
+
 ## Source
 
 - **Upstream**: <https://github.com/snapcore/snapd>
@@ -37,22 +47,22 @@ Total: **972,872** lines of code across **4839** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,066 · **Forks**: 727 · **Open issues**: 0 · **Contributors**: 315
+- **Stars**: 2,066 · **Forks**: 729 · **Open issues**: 0 · **Contributors**: 315
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 15346 · **Open PRs**: 304 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 64009
+- **Releases**: 183 · **Merged PRs**: 15346 · **Open PRs**: 305 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 64009
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-28 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-02 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-29 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-03 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for snapd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:01:53Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:08:07Z._
